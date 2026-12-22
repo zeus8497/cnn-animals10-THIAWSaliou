@@ -1,0 +1,5 @@
+Expérience,Famille,Optimiseur,LR initial,Weight decay,Batch,Paramètres entraînables,Époques effectuées,Meilleure époque,F1 macro val,Accuracy val,Durée entraînement (min),s / époque
+A1,CNN de zéro,"SGD (m=0.9, Nesterov)",0.01,0.0001,32,3390442,12,11,0.7278,0.7471,16.6,82.8
+A2,CNN de zéro,AdamW,0.0003,0.0001,32,3390442,12,11,0.7563,0.7777,54.9,274.7
+B1,ResNet-18 transfert,"SGD (m=0.9, Nesterov)",0.003,0.0001,32,8398858,12,12,0.9744,0.9766,6.3,31.3
+B2,ResNet-18 transfert,AdamW,0.0001,0.0001,32,8398858,12,10,0.9748,0.9763,5.8,28.9

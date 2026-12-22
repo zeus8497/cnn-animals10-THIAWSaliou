@@ -1,0 +1,11 @@
+# Python 3.12. Pour torch/torchvision avec CUDA, installer depuis l'index PyTorch :
+#   pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0
+torchvision==0.23.0
+numpy
+pandas
+matplotlib
+Pillow
+scikit-learn
+kagglehub
+jupyter
