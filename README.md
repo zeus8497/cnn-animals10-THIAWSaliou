@@ -170,4 +170,4 @@ L'analyse complète et les erreurs commentées sont dans les sections **D7** et 
 
 ## Vidéo
 
-Lien vers la vidéo de présentation : *à ajouter*.
+Lien vers la vidéo de présentation : https://drive.google.com/file/d/1RLbf9mdaGo62J5qyBnfBvQP0Omnb_OBC/view?usp=vids_web.
